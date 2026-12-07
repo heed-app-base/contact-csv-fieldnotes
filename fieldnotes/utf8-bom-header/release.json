@@ -1,0 +1,8 @@
+{
+  "slug": "utf8-bom-header",
+  "title": "Validate CSV headers when UTF-8 files include a byte-order mark",
+  "article_sha256": "93dc0efcb405f4edabaac6705f886345597f21d579d1f790bad9e81ac0d14ae0",
+  "example_sha256": "f8a2a8d64b8c6dc10e3db78a78303e8792ae086fd269476711ec641863c1b060",
+  "published_date_pacific": "2026-12-07",
+  "published_week": "2026-W50"
+}
